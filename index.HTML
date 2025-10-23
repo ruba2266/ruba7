@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unsplash API Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Unsplash API</h2>
+
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search for images..." />
+        <button onclick="searchUsingXHR()">Search using XHR</button>
+        <button onclick="searchUsingFetch()">Search using Fetch (Promises)</button>
+        <button onclick="searchUsingAsync()">Search using Fetch (Async/Await)</button>
+    </div>
+
+    <div id="imageContainer" class="image-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
